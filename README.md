@@ -2,6 +2,8 @@
 
 # Lux IDs Package
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/ids&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/ids&ref=main&action=edit)
+
 [![Go Reference](https://pkg.go.dev/badge/github.com/luxfi/ids.svg)](https://pkg.go.dev/github.com/luxfi/ids)
 [![Go Report Card](https://goreportcard.com/badge/github.com/luxfi/ids)](https://goreportcard.com/report/github.com/luxfi/ids)
 
