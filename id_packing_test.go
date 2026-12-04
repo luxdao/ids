@@ -10,11 +10,11 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/crypto/hash"
+	"lux.network/crypto/hash"
 )
 
 // referencePacker reproduces the exact byte layout the historical
-// github.com/luxfi/codec/wrappers.Packer produced for Prefix / Append
+// lux.network/codec/wrappers.Packer produced for Prefix / Append
 // preimages. It exists only inside this test file to lock down byte-equality
 // after dropping the codec dependency.
 //

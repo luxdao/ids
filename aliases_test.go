@@ -8,9 +8,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids/idstest"
+	"lux.network/ids/idstest"
 
-	. "github.com/luxfi/ids"
+	. "lux.network/ids"
 )
 
 func TestAliaser(t *testing.T) {

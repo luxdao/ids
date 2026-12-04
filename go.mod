@@ -1,9 +1,9 @@
-module github.com/luxfi/ids
+module lux.network/ids
 
 go 1.27.1
 
 require (
-	github.com/luxfi/crypto v1.20.2
+	lux.network/crypto v1.20.14
 	github.com/mr-tron/base58 v1.3.0
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.52.0
@@ -12,7 +12,7 @@ require (
 require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/kr/pretty v0.3.1 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
+	lux.network/mock v0.2.1 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
 	go.uber.org/mock v0.6.0 // indirect

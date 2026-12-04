@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/crypto/cb58"
+	"lux.network/crypto/cb58"
 )
 
 func TestNodeIDEquality(t *testing.T) {
